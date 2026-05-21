@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/upload/route": "/api/upload",
+  "/api/vanban/[type]/route": "/api/vanban/[type]",
+  "/con-dau/page": "/con-dau",
+  "/favicon.ico/route": "/favicon.ico",
+  "/form-vanban/page": "/form-vanban",
+  "/giao-viec/page": "/giao-viec",
+  "/lich-cong-tac/page": "/lich-cong-tac",
+  "/lien-ket/page": "/lien-ket",
+  "/login/page": "/login",
+  "/luu-tru/page": "/luu-tru",
+  "/page": "/",
+  "/thong-ke/page": "/thong-ke",
+  "/tien-do/page": "/tien-do",
+  "/tra-cuu/page": "/tra-cuu",
+  "/trang-in/page": "/trang-in",
+  "/vanban-den/page": "/vanban-den",
+  "/vanban-di/page": "/vanban-di"
+}

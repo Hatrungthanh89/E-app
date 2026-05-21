@@ -1,0 +1,167 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/vanban/[type]",
+      "regex": "^/api/vanban/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPtype": "nxtPtype"
+      },
+      "namedRegex": "^/api/vanban/(?<nxtPtype>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/upload",
+      "regex": "^/api/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/upload(?:/)?$"
+    },
+    {
+      "page": "/con-dau",
+      "regex": "^/con\\-dau(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/con\\-dau(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/form-vanban",
+      "regex": "^/form\\-vanban(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/form\\-vanban(?:/)?$"
+    },
+    {
+      "page": "/giao-viec",
+      "regex": "^/giao\\-viec(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/giao\\-viec(?:/)?$"
+    },
+    {
+      "page": "/lich-cong-tac",
+      "regex": "^/lich\\-cong\\-tac(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lich\\-cong\\-tac(?:/)?$"
+    },
+    {
+      "page": "/lien-ket",
+      "regex": "^/lien\\-ket(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lien\\-ket(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/luu-tru",
+      "regex": "^/luu\\-tru(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/luu\\-tru(?:/)?$"
+    },
+    {
+      "page": "/thong-ke",
+      "regex": "^/thong\\-ke(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/thong\\-ke(?:/)?$"
+    },
+    {
+      "page": "/tien-do",
+      "regex": "^/tien\\-do(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tien\\-do(?:/)?$"
+    },
+    {
+      "page": "/tra-cuu",
+      "regex": "^/tra\\-cuu(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tra\\-cuu(?:/)?$"
+    },
+    {
+      "page": "/trang-in",
+      "regex": "^/trang\\-in(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/trang\\-in(?:/)?$"
+    },
+    {
+      "page": "/vanban-den",
+      "regex": "^/vanban\\-den(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vanban\\-den(?:/)?$"
+    },
+    {
+      "page": "/vanban-di",
+      "regex": "^/vanban\\-di(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/vanban\\-di(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
